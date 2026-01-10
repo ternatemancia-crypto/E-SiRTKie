@@ -1,0 +1,25 @@
+
+{
+  "short_name": "SiRTKie",
+  "name": "Sistem Informasi RT Kieraha",
+  "description": "Sistem Informasi Rukun Tetangga berbasis digital",
+  "icons": [
+    {
+      "src": "https://i.ibb.co.com/rKj7GJ2f/logo-sirtkie.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "https://i.ibb.co.com/rKj7GJ2f/logo-sirtkie.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "orientation": "portrait",
+  "theme_color": "#ea580c",
+  "background_color": "#ffedd5"
+}

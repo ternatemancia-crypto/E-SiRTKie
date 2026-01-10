@@ -1,0 +1,5 @@
+{
+  "name": "Copy of SiRTKie-APP-Mobile Ver 1.0",
+  "description": "SiRTKie (Sistem Informasi Rukun Tetangga Kieraha) is a web-based administration application for local communities (RT), designed for officials and residents. It features a modern interface for managing citizen data, finances, and information, using Google Sheets as a database.",
+  "requestFramePermissions": []
+}
